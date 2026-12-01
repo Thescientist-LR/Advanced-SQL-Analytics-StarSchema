@@ -1,0 +1,13 @@
+customer_id,customer_name,segment,region,signup_date
+1,Adeola Stores,Enterprise,North,2023-11-02
+2,Bello & Sons,Enterprise,South,2023-09-18
+3,Chika Foods,Enterprise,East,2024-01-05
+4,Delta Logistics,Enterprise,West,2023-12-11
+5,Emeka Traders,SMB,North,2024-02-14
+6,Funmi Textiles,SMB,South,2024-01-22
+7,Garba Electronics,SMB,East,2024-03-03
+8,Halima Pharmacy,SMB,West,2024-02-27
+9,Ife Prints,Consumer,North,2024-04-09
+10,Jide Repairs,Consumer,South,2024-05-15
+11,Kemi Salon,Consumer,East,2024-06-21
+12,Lanre Studio,Consumer,West,2024-07-08
